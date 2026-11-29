@@ -1,5 +1,13 @@
 [
 	{
+		"version": "1.5.17",
+		"commit": "9e25554f4d9b0f9ac08acbc85e9c08d804bb6db0",
+		"url": "https://github.com/karyalangitdigital/cairn-releases/releases/download/v1.5.17/CairnSetup-x64.exe",
+		"sha256hash": "9441654b30b799a577c87604991692627f7a4826f5eefe98b378e50fef2ab0af",
+		"size": 112769913,
+		"releasedAt": "2026-11-29T09:23:51.071Z"
+	},
+	{
 		"version": "1.5.16",
 		"commit": "8164d874a2cf700b859045270b3f9313487d4a30",
 		"url": "https://github.com/karyalangitdigital/cairn-releases/releases/download/v1.5.16/CairnSetup-x64.exe",
